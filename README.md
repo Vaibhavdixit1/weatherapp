@@ -1,9 +1,9 @@
-# 🌤️ Weather Forecast App
+# Weather Forecast App
 
 A responsive and feature-rich weather application built with **Next.js**, **Tailwind CSS**, and **TypeScript**. This app allows users to search for weather information by city or ZIP code, view current conditions, see a 5-day forecast, and access weather based on their current location.
 
 ---
-## 🛠️ Tech Stack
+## Tech Stack
 
 - [Next.js](https://nextjs.org/) (React Framework)
 - [Tailwind CSS](https://tailwindcss.com/)
